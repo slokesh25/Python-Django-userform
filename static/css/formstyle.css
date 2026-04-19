@@ -1,0 +1,20 @@
+ h1{
+    text-shadow:white;
+    align-content: center;
+    }
+input{
+    margin: 10px;
+    }
+form{
+    margin-bottom: 50px;
+    }
+    body{
+        color:ivory;
+        background-image: url(./../static/image/bg.jpg);
+        background-repeat: no-repeat;
+        background-size: cover; 
+        background-attachment: fixed;
+    }
+fieldset{
+    border: 5px solid white;
+}
